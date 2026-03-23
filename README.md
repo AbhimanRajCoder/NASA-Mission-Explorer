@@ -16,12 +16,8 @@ flowchart TD
     D -->|Fetch Request| E[NASA APOD API\nhttps://api.nasa.gov/]
     E -->|JSON Response| D
 
-    D --> F{Media Type?}
-    F -->|Image| G[Render Image\nSD / HD Toggle]
-    F -->|Video| H[Render Video\nEmbed]
-
-    G --> I[Dynamic Content Area]
-    H --> I
+    D --> F[Render Image\nSD / HD Toggle]
+    F --> I[Dynamic Content Area]
 
     D --> K[LocalStorage]
     K -->|Save / Load| L[Favorites Panel]
@@ -42,7 +38,7 @@ flowchart TD
 ## Features
 
 - **Date Picker** – View astronomy content for any selected date
-- **Daily Space Feed** – Explore NASA's APOD collection
+- **Daily Space Feed** – Explore NASA's APOD image collection
 - **HD Image Toggle** – Switch between standard and high-resolution images
 - **Favorites** – Save favorite items using LocalStorage
 - **Dark Mode** – Clean space-themed dark interface
