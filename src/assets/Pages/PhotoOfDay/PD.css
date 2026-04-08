@@ -357,3 +357,50 @@
     text-transform: uppercase;
     margin-right: 5px;
 }
+
+.error-box {
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.02);
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.error-status {
+    color: #ff4444;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    opacity: 0.8;
+}
+
+.error-text {
+    color: #fff;
+    font-size: 1rem;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.error-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.retry-btn, .date-btn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: #fff;
+    padding: 8px 15px;
+    font-size: 0.7rem;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: all 0.2s;
+}
+
+.retry-btn:hover, .date-btn:hover {
+    background: #fff;
+    color: #000;
+}

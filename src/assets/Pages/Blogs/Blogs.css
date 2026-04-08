@@ -1,4 +1,4 @@
-.blog-cards{
+.cards{
     width:300px;
     height: 500px;
     color:#fff;
@@ -9,16 +9,18 @@
     justify-content: center;
     flex-direction: column;
 }
+
 .blog-img{
     width:250px;
     height:150px;
-    margin-left:2%;
 }
+
 .headingdiv{
     margin-top:10%;
     text-align: center;
 }
-.bloghead{
+
+.heading1{
     color:#fff;
     font-size:2.8rem;
     text-transform: uppercase;
@@ -30,7 +32,72 @@
     align-items: center;
     justify-content: center;
     gap:25px;
-    margin-top:5%;
+    margin-top:3%;
+    flex-wrap: wrap;
+}
+
+.controls-panel {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+  padding: 0 20px;
+}
+
+.search-input, .filter-select, .sort-select {
+  padding: 10px 15px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+  outline: none;
+}
+
+.search-input {
+  width: 250px;
+}
+
+.filter-select option, .sort-select option {
+  background: #1a1a1a;
+  color: white;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.like-btn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.8rem;
+}
+
+.like-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.like-btn.liked {
+  border-color: #ff4d4d;
+  color: #ff4d4d;
+  background: rgba(255, 77, 77, 0.1);
+}
+
+.no-results {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-top: 50px;
+  font-family: 'Orbitron', sans-serif;
 }
 
 .blog-card-content{
@@ -39,6 +106,25 @@
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    text-align: center;
+}
+
+.blog-card-title {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+}
+
+.blog-card-description {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  height: 80px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
 }
 
 .blog-card-link{
@@ -57,7 +143,6 @@
   transition: all 0.3s ease-in-out;
   font-family: 'Orbitron', sans-serif;
   font-size: 0.8rem;
-  margin-top:6%;
 }
 
 .blog-card-link:hover{

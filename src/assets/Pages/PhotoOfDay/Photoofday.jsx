@@ -126,9 +126,12 @@ const Apod = () => {
       )}
 
       {error && (
-        <div className="error-container">
-          <p className="error-message">Oops! {error}</p>
-          <button onClick={() => fetchApod(date)} className="retry-btn">Retry Journey</button>
+        <div className="error-box">
+          <p className="error-status">NO IMAGE FOUND</p>
+          <p className="error-text">{error}</p>
+          <div className="error-buttons">
+            <button onClick={() => fetchApod(startDate)} className="retry-btn">RETRY,PLEASE CHOOSE A DIFFERENT DATE</button>
+          </div>
         </div>
       )}
 
